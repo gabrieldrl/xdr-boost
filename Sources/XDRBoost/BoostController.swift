@@ -3,12 +3,12 @@ import Observation
 import ServiceManagement
 
 enum BoostPreset: Double, CaseIterable, Identifiable {
-    case x1 = 1
+    case x1_5 = 1.5
     case x2 = 2
     case x4 = 4
 
     var id: Double { rawValue }
-    var label: String { "\(Int(rawValue))×" }
+    var label: String { rawValue.formatted(.number.precision(.fractionLength(0...1))) + "×" }
 }
 
 /// Turns EDR on (via a 1×1 HDR window per display) and scales each display's
