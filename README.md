@@ -1,4 +1,6 @@
-# XDR Boost
+<p align="center">
+  <img src="assets/hero.png" alt="XDR Boost" width="800">
+</p>
 
 A tiny menu bar app that makes your Mac's XDR display brighter, so it's easier to see in sunlight or bright rooms.
 
