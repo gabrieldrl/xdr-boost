@@ -79,4 +79,4 @@ For everyday use, 2× or lower is a good balance. Turn on **Only when plugged in
 
 ## License
 
-TBD
+[MIT](LICENSE)
